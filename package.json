@@ -12,6 +12,7 @@
     "@elevenlabs/client": "^0.13.1",
     "@elevenlabs/react": "^0.13.1",
     "next": "16.1.6",
+    "openai": "^6.18.0",
     "pixi-live2d-display": "^0.3.1",
     "pixi.js": "^5.3.12",
     "react": "19.2.3",
